@@ -1,8 +1,9 @@
----
 version: 2
 updates:
   - package-ecosystem: docker
-    directory: '/'
+    directories:
+      - '/server'
+      - '/load-balancer'
     schedule:
       interval: 'monthly'
     open-pull-requests-limit: 5
